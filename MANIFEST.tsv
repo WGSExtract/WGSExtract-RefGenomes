@@ -1,2 +1,3 @@
 release	file	asset_name	original_folder	bytes	original_modified	sha256	download_url
 hs.build37.1	hs.build37.1.fa.gz	hs.build37.1.fa.gz	WGSEReleasev3\Reference_Genomes	875057309	2016-06-08T05:23:12	a92b33bbef3161623d05e5a79ad641ccd05bf1cdf4efcab72c7f4bdde21f4fc0	https://github.com/WGSExtract/WGSExtract-RefGenomes/releases/download/hs.build37.1/hs.build37.1.fa.gz
+hs37d5	hs37d5.fa.gz	hs37d5.fa.gz	WGSEReleasev4\Reference_Genomes\Deprecated	892384594	2020-02-12T19:28:34	a0cebfae3e2090691f730f2177b10e3a7a10a7072854e7e2caf3a8f19b7c5bc5	https://github.com/WGSExtract/WGSExtract-RefGenomes/releases/download/hs37d5/hs37d5.fa.gz
